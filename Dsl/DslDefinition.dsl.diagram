@@ -1,0 +1,590 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<microsoft.VisualStudio.Modeling.DslDesigner.DslDesignerDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 18.259441832005976, 16.091043294270833" isCompleteView="false" name="DslDefinition">
+  <DslMoniker Name="/Company.DeliveryLanguage/DeliveryLanguage" />
+  <nestedChildShapes>
+    <microsoft.VisualStudio.Modeling.DslDesigner.DomainModelElements Id="e5f645c0-18ea-4d68-b530-c2868dc7f537" absoluteBounds="0, 0, 5.76666667163372, 16.091043294270833">
+      <nestedChildShapes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape Id="5bd6933d-bf39-43ff-b8df-e41c0a4edf87" isExpanded="false" absoluteBounds="1.6, 2.4316910807291667, 1.35, 0.25">
+          <DomainRelationshipMoniker Name="/Company.DeliveryLanguage/DeliveryModelHasClients" />
+          <relativeChildShapes />
+          <nestedChildShapes>
+            <elementListCompartment Id="51ddf5bb-9819-4853-917d-ee7ebca7a544" absoluteBounds="1.6, 2.4316910807291667, 0.125, 0.2493896484375" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape Id="69213a5e-5ff0-4b0f-a967-9b1f28ae25b2" isExpanded="false" absoluteBounds="1.6, 3.8116910807291666, 1.35, 0.25">
+          <DomainRelationshipMoniker Name="/Company.DeliveryLanguage/DeliveryModelHasWarehoused" />
+          <relativeChildShapes />
+          <nestedChildShapes>
+            <elementListCompartment Id="3eeeda2f-11ed-4013-b0c6-4ac633f09321" absoluteBounds="1.6, 3.8116910807291666, 0.125, 0.2493896484375" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape Id="54968b6b-6f41-4443-897e-4d261c8a50dc" isExpanded="false" absoluteBounds="1.6, 4.5016910807291666, 1.35, 0.25">
+          <DomainRelationshipMoniker Name="/Company.DeliveryLanguage/DeliveryModelHasCouriered" />
+          <relativeChildShapes />
+          <nestedChildShapes>
+            <elementListCompartment Id="b8e249ce-10e5-4783-b633-3081542481bf" absoluteBounds="1.6, 4.5016910807291666, 0.125, 0.2493896484375" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape Id="86d4ce90-c58e-4394-91a1-1e9e6cd1cf02" isExpanded="false" absoluteBounds="1.6, 3.1216910807291667, 1.35, 0.25">
+          <DomainRelationshipMoniker Name="/Company.DeliveryLanguage/DeliveryModelHasDeliveries" />
+          <relativeChildShapes />
+          <nestedChildShapes>
+            <elementListCompartment Id="c0c31802-791a-4d96-8b38-97dd34448b93" absoluteBounds="1.6, 3.1216910807291667, 0.125, 0.2493896484375" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape Id="cf8a3a23-80f6-445c-b306-0dad42ceb4d0" isExpanded="false" absoluteBounds="1.6, 1.7416910807291668, 1.35, 0.25">
+          <DomainRelationshipMoniker Name="/Company.DeliveryLanguage/DeliveryModelHasOrdered" />
+          <relativeChildShapes />
+          <nestedChildShapes>
+            <elementListCompartment Id="12010cfa-60ba-4e7f-be71-e965a1ffde31" absoluteBounds="1.6, 1.7416910807291668, 0.125, 0.2493896484375" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape Id="1ff7fbd5-9194-4c26-abae-a56e03f11683" isExpanded="false" absoluteBounds="1.6, 6.5056835937499988, 1.35, 0.25">
+          <DomainRelationshipMoniker Name="/Company.DeliveryLanguage/ClientPlacesOrders" />
+          <relativeChildShapes />
+          <nestedChildShapes>
+            <elementListCompartment Id="5a32fd43-5d3c-4bbe-90dd-bb636435e20a" absoluteBounds="1.6, 6.5056835937499988, 0.125, 0.2493896484375" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape Id="f3abc0e2-2ff8-4e9c-b667-b2ebdea4d1bb" isExpanded="false" absoluteBounds="1.6, 10.513668619791666, 1.35, 0.25">
+          <DomainRelationshipMoniker Name="/Company.DeliveryLanguage/WarehouseStoresOrders" />
+          <relativeChildShapes />
+          <nestedChildShapes>
+            <elementListCompartment Id="60d32869-92b1-43e2-925f-9f7096ca078e" absoluteBounds="1.6, 10.513668619791666, 0.125, 0.2493896484375" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape Id="f8707837-a27c-471b-a1dd-10225b4ae369" isExpanded="false" absoluteBounds="1.6, 8.5096761067708329, 1.35, 0.25">
+          <DomainRelationshipMoniker Name="/Company.DeliveryLanguage/OrderHasDelivery" />
+          <relativeChildShapes />
+          <nestedChildShapes>
+            <elementListCompartment Id="eabb5271-ba23-4e7c-8a64-65347c2285e6" absoluteBounds="1.6, 8.5096761067708329, 0.125, 0.2493896484375" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape Id="b114a822-e4dc-453e-94a0-9af980b0c29d" isExpanded="false" absoluteBounds="1.6, 12.5176611328125, 1.35, 0.25">
+          <DomainRelationshipMoniker Name="/Company.DeliveryLanguage/CourierPerformsDelivery" />
+          <relativeChildShapes />
+          <nestedChildShapes>
+            <elementListCompartment Id="b38c7a2d-4a26-4cfe-a960-2917ff715629" absoluteBounds="1.6, 12.5176611328125, 0.125, 0.2493896484375" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape Id="18aad532-f85e-49c1-9563-6d241b1cd080" isExpanded="false" absoluteBounds="1.6, 14.521653645833334, 1.35, 0.25">
+          <DomainRelationshipMoniker Name="/Company.DeliveryLanguage/DeliveryForClient" />
+          <relativeChildShapes />
+          <nestedChildShapes>
+            <elementListCompartment Id="7abbf9a9-f417-4f21-a7a4-f493d5d33ef8" absoluteBounds="1.6, 14.521653645833334, 0.125, 0.2493896484375" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipAsClassShape Id="0f5506e0-2d87-414f-be0c-caf8a3d3d0fb" absoluteBounds="0.5, 15.091653645833334, 1.6666666716337204, 0.7493896484375">
+          <RootNodeMoniker Id="140714be-d9f4-466e-a833-971488661079" />
+          <nestedChildShapes>
+            <elementListCompartment Id="a6f15693-088e-42cb-95dc-37eb4655857f" absoluteBounds="0.515, 15.491653645833335, 1.6366666716337206, 0.2493896484375" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.RelationshipAsClassShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShape Id="67fea70f-e46a-45d4-90d2-c06276f557df" isExpanded="false" absoluteBounds="3.85, 2.4316910807291667, 1.6666666716337204, 0.39">
+          <SourceRoleNodeMoniker Id="f23271d4-c969-4552-ac3a-1c4be0a3f1af" />
+          <nestedChildShapes>
+            <elementListCompartment Id="21236fdf-b9f7-4bb8-8e84-3cff1cf8c4ab" absoluteBounds="3.85, 2.4316910807291667, 0.125, 0.63399251302083326" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.ClassShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShape Id="a7e65823-205d-4f32-8ce5-bd2a853d9e47" isExpanded="false" absoluteBounds="3.85, 3.8116910807291666, 1.6666666716337204, 0.39">
+          <SourceRoleNodeMoniker Id="adf3ac47-d317-4291-ad93-05f6210421a4" />
+          <nestedChildShapes>
+            <elementListCompartment Id="48e2e70f-2d6c-453d-9e41-b789997d014c" absoluteBounds="3.85, 3.8116910807291666, 0.125, 0.63399251302083326" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.ClassShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShape Id="8afed2b5-e511-4423-a368-666aa25cc277" isExpanded="false" absoluteBounds="3.85, 4.5016910807291666, 1.6666666716337204, 0.39">
+          <SourceRoleNodeMoniker Id="11fda2a4-0049-47a9-bc65-7913d80bdd5c" />
+          <nestedChildShapes>
+            <elementListCompartment Id="c3291c3f-5f0b-465c-b8ed-85326e2834ba" absoluteBounds="3.85, 4.5016910807291666, 0.125, 0.63399251302083326" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.ClassShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShape Id="04710ecb-0205-4ec8-92f1-2e1f7a40067b" isExpanded="false" absoluteBounds="3.85, 3.1216910807291667, 1.6666666716337204, 0.39">
+          <SourceRoleNodeMoniker Id="c671ed61-eb43-44db-80fd-b8cd986cfc1f" />
+          <nestedChildShapes>
+            <elementListCompartment Id="63958d2b-39f7-437d-8ec4-d19cb6fa9308" absoluteBounds="3.85, 3.1216910807291667, 0.125, 0.63399251302083326" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.ClassShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShape Id="2f902170-1de4-4618-9f19-8612dffa7abc" isExpanded="false" absoluteBounds="3.85, 1.7416910807291668, 1.6666666716337204, 0.39">
+          <SourceRoleNodeMoniker Id="c47cc0ac-87a6-441b-8f90-f442cd4679d7" />
+          <nestedChildShapes>
+            <elementListCompartment Id="c5692844-9c27-4949-8ef3-74e6b23402ce" absoluteBounds="3.85, 1.7416910807291668, 0.125, 0.63399251302083326" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.ClassShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShape Id="21cb3996-ad49-42f4-801e-f1ef19a59e01" isExpanded="false" absoluteBounds="3.85, 6.5056835937499988, 1.6666666716337204, 0.39">
+          <SourceRoleNodeMoniker Id="acf7f539-d36a-4f90-badc-1f08443376ec" />
+          <nestedChildShapes>
+            <elementListCompartment Id="59d8e71d-74a3-4e8a-9d1b-1eb8b04f370d" absoluteBounds="3.85, 6.5056835937499988, 0.125, 0.63399251302083326" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.ClassShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShape Id="c9248b96-e4a3-42e0-8965-ceef28b24bf8" isExpanded="false" absoluteBounds="3.85, 10.513668619791666, 1.6666666716337204, 0.39">
+          <SourceRoleNodeMoniker Id="9e69bc4e-959f-45e6-a04a-5f8cb55c1d61" />
+          <nestedChildShapes>
+            <elementListCompartment Id="4492fb20-2e46-4172-b342-87b5db10c860" absoluteBounds="3.85, 10.513668619791666, 0.125, 0.63399251302083326" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.ClassShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShape Id="f5aef7ee-d57f-4afa-bb9d-acc543f9aa24" isExpanded="false" absoluteBounds="3.85, 8.5096761067708329, 1.6666666716337204, 0.39">
+          <SourceRoleNodeMoniker Id="344da0b0-2980-4d91-b7ec-1e5a7d08a9e5" />
+          <nestedChildShapes>
+            <elementListCompartment Id="456d229d-3fbd-4693-95d4-f5994be60d89" absoluteBounds="3.85, 8.5096761067708329, 0.125, 0.63399251302083326" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.ClassShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShape Id="a8bc28fc-d7f2-4eaa-9190-3421b4e1739b" isExpanded="false" absoluteBounds="3.85, 12.5176611328125, 1.6666666716337204, 0.39">
+          <SourceRoleNodeMoniker Id="2b649f09-8ec2-4ed3-bd10-6de27b0f73ef" />
+          <nestedChildShapes>
+            <elementListCompartment Id="843f8e18-2840-461e-aec2-9887cba6135b" absoluteBounds="3.85, 12.5176611328125, 0.125, 0.63399251302083326" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.ClassShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShape Id="868d5cd3-bcf6-4fbe-9e72-b7a01459cb6e" isExpanded="false" absoluteBounds="3.85, 14.521653645833334, 1.6666666716337204, 0.39">
+          <SourceRoleNodeMoniker Id="92cda613-5575-47c0-848b-95c11e4e3547" />
+          <nestedChildShapes>
+            <elementListCompartment Id="c5f584f1-121a-4df7-86ee-b6f7f19204ee" absoluteBounds="3.85, 14.521653645833334, 0.125, 0.63399251302083326" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.ClassShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShape Id="fcbbb7a2-19f1-4413-b6ea-e65af4709838" absoluteBounds="0.5, 0.5, 1.6666666716337204, 0.94169108072916674">
+          <RootNodeMoniker Id="18be33e1-496c-48ae-afc2-54768b8d2630" />
+          <relativeChildShapes>
+            <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipPort Id="ebc81b5f-bf0f-48e3-9a91-2e5833df144c" absoluteBounds="0.74, 1.3916910807291667, 0.1, 0.1" />
+          </relativeChildShapes>
+          <nestedChildShapes>
+            <elementListCompartment Id="9ac4a675-359a-4cdd-a735-660c1417ebb9" absoluteBounds="0.515, 0.9, 1.6366666716337206, 0.44169108072916663" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.ClassShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShape Id="9e4b4710-f921-4197-8999-a3b0c0d137f1" absoluteBounds="0.5, 5.071691080729166, 1.6666666716337204, 1.133992513020833">
+          <RootNodeMoniker Id="bf948545-ca4d-44f2-a129-96a45c71bd9c" />
+          <relativeChildShapes>
+            <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipPort Id="f37ac5fc-aab7-4270-a38a-ca9822fff893" absoluteBounds="0.74, 6.1556835937499992, 0.1, 0.1" />
+          </relativeChildShapes>
+          <nestedChildShapes>
+            <elementListCompartment Id="c22af20b-d90c-47c6-a581-3e86bad3647a" absoluteBounds="0.515, 5.4716910807291663, 1.6366666716337206, 0.63399251302083326" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.ClassShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShape Id="565c9896-8ac3-4175-9388-792ba8bb1692" absoluteBounds="0.5, 7.0756835937499982, 1.6666666716337204, 1.133992513020833">
+          <RootNodeMoniker Id="5fb7b06d-be0f-46bf-8419-0d7d093bc03e" />
+          <relativeChildShapes>
+            <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipPort Id="1668e8dd-dcc1-4d34-a84f-6d8d0567b84d" absoluteBounds="0.74, 8.1596761067708314, 0.1, 0.1" />
+          </relativeChildShapes>
+          <nestedChildShapes>
+            <elementListCompartment Id="564f4ad9-55bd-4919-b8a4-af654ee1f5c2" absoluteBounds="0.515, 7.47568359375, 1.6366666716337206, 0.63399251302083326" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.ClassShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShape Id="0b7a4458-a628-4c21-956b-f02fe4c65c13" absoluteBounds="0.5, 9.0796761067708331, 1.6666666716337204, 1.133992513020833">
+          <RootNodeMoniker Id="ecb2329e-99b0-49e9-85a6-d60914293c87" />
+          <relativeChildShapes>
+            <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipPort Id="0b8f77df-e4cf-4a44-8b2d-ce3ae4801d17" absoluteBounds="0.74, 10.163668619791666, 0.1, 0.1" />
+          </relativeChildShapes>
+          <nestedChildShapes>
+            <elementListCompartment Id="6ed01350-33fb-4c4b-a996-c1b65b2c2501" absoluteBounds="0.515, 9.4796761067708353, 1.6366666716337206, 0.63399251302083326" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.ClassShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShape Id="5712e636-6028-42b7-96d6-370988798e11" absoluteBounds="0.5, 11.083668619791666, 1.6666666716337204, 1.133992513020833">
+          <RootNodeMoniker Id="73a07c9e-34cb-4653-9a2b-cfdd7defad5c" />
+          <relativeChildShapes>
+            <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipPort Id="b117bc5c-ed35-446d-81f0-5b64b242029a" absoluteBounds="0.74, 12.1676611328125, 0.1, 0.1" />
+          </relativeChildShapes>
+          <nestedChildShapes>
+            <elementListCompartment Id="9e22949c-ae94-484d-a6d1-4500f983e88e" absoluteBounds="0.515, 11.483668619791667, 1.6366666716337206, 0.63399251302083326" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.ClassShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShape Id="b90079fd-56eb-4a65-b377-9c0856fabb31" absoluteBounds="0.5, 13.0876611328125, 1.6666666716337204, 1.1339925130208339">
+          <RootNodeMoniker Id="bf226161-1977-4f7e-8013-d9c5032734cd" />
+          <relativeChildShapes>
+            <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipPort Id="df8254ac-99af-4a89-a826-a347c3add259" absoluteBounds="0.74, 14.171653645833333, 0.1, 0.1" />
+          </relativeChildShapes>
+          <nestedChildShapes>
+            <elementListCompartment Id="fbb17c87-affe-4858-901b-1090216bcb09" absoluteBounds="0.515, 13.487661132812502, 1.6366666716337206, 0.63399251302083326" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.ClassShape>
+      </nestedChildShapes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.DomainModelElements>
+    <microsoft.VisualStudio.Modeling.DslDesigner.DiagramElements Id="8c959750-3b31-4a1f-b4c5-8ca373519c32" absoluteBounds="5.76666667163372, 0, 12.492775160372256, 16.091043294270833">
+      <nestedChildShapes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.GeometryShapeShape Id="f6cdc5f1-54d1-4429-8541-1c315e01c670" absoluteBounds="6.26666667163372, 0.5, 1.6666666716337204, 1.2010807291666667">
+          <RootNodeMoniker Id="f1c4751e-ce80-4a17-9355-91a7a1e42be8" />
+          <nestedChildShapes>
+            <elementListCompartment Id="9c748f21-a3fc-441a-a02d-0ff927ea2100" absoluteBounds="6.28166667163372, 0.9, 1.6366666716337206, 0.2493896484375" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+            <elementListCompartment Id="b26e45e4-8b90-4f12-872d-463f423560d5" absoluteBounds="6.28166667163372, 1.1593896484375001, 1.6366666716337206, 0.44169108072916663" name="Decorators" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.GeometryShapeShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ConnectorShape Id="263fa7cc-b8bf-48d9-a8ec-4d249a6b58db" absoluteBounds="6.26666667163372, 1.8810807291666667, 1.6666666716337204, 1.008779296875">
+          <RootNodeMoniker Id="9e5710a0-e8f4-4a0d-94fb-49b090c63ab6" />
+          <nestedChildShapes>
+            <elementListCompartment Id="d4795def-7ad9-49e5-a6fb-f3c7cf941925" absoluteBounds="6.2816666716337206, 2.2810807291666668, 1.6366666716337206, 0.2493896484375" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+            <elementListCompartment Id="842b222d-1e06-40a9-833b-591a839524c5" absoluteBounds="6.2816666716337206, 2.5404703776041666, 1.6366666716337206, 0.2493896484375" name="Decorators" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.ConnectorShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.DiagramShape Id="341b97b5-8ab6-4997-9619-3f06423fe851" absoluteBounds="6.26666667163372, 3.0698600260416669, 2.0308953016996383, 0.7493896484375">
+          <RootNodeMoniker Id="c21f866c-f9e0-4699-a783-9f48a66d6059" />
+          <nestedChildShapes>
+            <elementListCompartment Id="fb824003-54a2-4bba-8536-e45787ac0e8b" absoluteBounds="6.2816666716337206, 3.4698600260416668, 2.000895301699638, 0.2493896484375" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.DiagramShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.GeometryShapeShape Id="0b693eed-a2a7-4578-a61c-5d11d508fceb" absoluteBounds="6.26666667163372, 3.999249674479167, 1.6666666716337204, 1.2010807291666663">
+          <RootNodeMoniker Id="8fa47963-475b-4863-a097-1fe7c937f6ea" />
+          <nestedChildShapes>
+            <elementListCompartment Id="95ce79ea-6340-4f97-bd4c-8b1bc0114884" absoluteBounds="6.28166667163372, 4.3992496744791669, 1.6366666716337206, 0.2493896484375" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+            <elementListCompartment Id="7c4e52d5-f75f-4a80-8fdf-c5440227979f" absoluteBounds="6.28166667163372, 4.6586393229166667, 1.6366666716337206, 0.44169108072916663" name="Decorators" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.GeometryShapeShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.GeometryShapeShape Id="e7ff59a6-ae7c-4909-80cb-bc4d6b98888d" absoluteBounds="6.26666667163372, 5.380330403645833, 1.6666666716337204, 1.2010807291666667">
+          <RootNodeMoniker Id="2c81e1d1-1808-4834-bcaa-0efd82cfb74f" />
+          <nestedChildShapes>
+            <elementListCompartment Id="8e0f79ab-d424-4673-a119-294b915a5d68" absoluteBounds="6.28166667163372, 5.7803304036458334, 1.6366666716337206, 0.2493896484375" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+            <elementListCompartment Id="cf04329d-464b-4abc-af9a-2935eb773590" absoluteBounds="6.28166667163372, 6.0397200520833332, 1.6366666716337206, 0.44169108072916663" name="Decorators" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.GeometryShapeShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.GeometryShapeShape Id="532c8713-d229-4f36-99ae-deee89f76ff5" absoluteBounds="6.26666667163372, 6.7614111328124995, 1.6666666716337204, 1.2010807291666667">
+          <RootNodeMoniker Id="d334dc6f-a7eb-48d0-80ff-6e7ad38f0b51" />
+          <nestedChildShapes>
+            <elementListCompartment Id="2edc5731-dbdc-46a8-8343-60ebfb5fc142" absoluteBounds="6.28166667163372, 7.1614111328125, 1.6366666716337206, 0.2493896484375" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+            <elementListCompartment Id="02b13e01-64f1-4ac4-b7b2-3559d7baf691" absoluteBounds="6.28166667163372, 7.42080078125, 1.6366666716337206, 0.44169108072916663" name="Decorators" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.GeometryShapeShape>
+        <microsoft.VisualStudio.Modeling.DslDesigner.GeometryShapeShape Id="d3c0d4ea-35c6-465b-8bfe-ca5e5063f1eb" absoluteBounds="6.26666667163372, 8.1424918619791669, 1.6666666716337204, 1.2010807291666659">
+          <RootNodeMoniker Id="e2ca6c65-8323-4cfd-b8ee-dde8f11c1326" />
+          <nestedChildShapes>
+            <elementListCompartment Id="ceb4e033-2d35-42ed-9448-144862eddb09" absoluteBounds="6.28166667163372, 8.5424918619791672, 1.6366666716337206, 0.2493896484375" name="Properties" titleTextColor="Black" itemTextColor="Black" />
+            <elementListCompartment Id="995ab5d3-a893-4cb7-ac66-09095dc28afc" absoluteBounds="6.28166667163372, 8.801881510416667, 1.6366666716337206, 0.44169108072916663" name="Decorators" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </microsoft.VisualStudio.Modeling.DslDesigner.GeometryShapeShape>
+      </nestedChildShapes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.DiagramElements>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(1.6 : 2.60169108072917); (0.79 : 2.60169108072917); (0.79 : 1.49169108072917)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="e206851f-31ea-4d49-a443-b8115b3e726e" multiplicitySymbol="0..*" treeOrder="1">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="5bd6933d-bf39-43ff-b8df-e41c0a4edf87" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipPortMoniker Id="ebc81b5f-bf0f-48e3-9a91-2e5833df144c" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(2.95 : 2.60169108072917); (3.85 : 2.60169108072917)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="e37b3710-5105-4dea-b3dc-08d96f12af2d" multiplicitySymbol="1..1" treeOrder="0">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="5bd6933d-bf39-43ff-b8df-e41c0a4edf87" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShapeMoniker Id="67fea70f-e46a-45d4-90d2-c06276f557df" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(1.6 : 3.98169108072917); (0.79 : 3.98169108072917); (0.79 : 1.49169108072917)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="e206851f-31ea-4d49-a443-b8115b3e726e" multiplicitySymbol="0..*" treeOrder="3">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="69213a5e-5ff0-4b0f-a967-9b1f28ae25b2" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipPortMoniker Id="ebc81b5f-bf0f-48e3-9a91-2e5833df144c" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(2.95 : 3.98169108072917); (3.85 : 3.98169108072917)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="e37b3710-5105-4dea-b3dc-08d96f12af2d" multiplicitySymbol="1..1" treeOrder="0">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="69213a5e-5ff0-4b0f-a967-9b1f28ae25b2" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShapeMoniker Id="a7e65823-205d-4f32-8ce5-bd2a853d9e47" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(1.6 : 4.67169108072917); (0.79 : 4.67169108072917); (0.79 : 1.49169108072917)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="e206851f-31ea-4d49-a443-b8115b3e726e" multiplicitySymbol="0..*" treeOrder="4">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="54968b6b-6f41-4443-897e-4d261c8a50dc" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipPortMoniker Id="ebc81b5f-bf0f-48e3-9a91-2e5833df144c" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(2.95 : 4.67169108072917); (3.85 : 4.67169108072917)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="e37b3710-5105-4dea-b3dc-08d96f12af2d" multiplicitySymbol="1..1" treeOrder="0">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="54968b6b-6f41-4443-897e-4d261c8a50dc" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShapeMoniker Id="8afed2b5-e511-4423-a368-666aa25cc277" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(1.6 : 3.29169108072917); (0.79 : 3.29169108072917); (0.79 : 1.49169108072917)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="e206851f-31ea-4d49-a443-b8115b3e726e" multiplicitySymbol="0..*" treeOrder="2">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="86d4ce90-c58e-4394-91a1-1e9e6cd1cf02" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipPortMoniker Id="ebc81b5f-bf0f-48e3-9a91-2e5833df144c" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(2.95 : 3.29169108072917); (3.85 : 3.29169108072917)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="e37b3710-5105-4dea-b3dc-08d96f12af2d" multiplicitySymbol="1..1" treeOrder="0">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="86d4ce90-c58e-4394-91a1-1e9e6cd1cf02" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShapeMoniker Id="04710ecb-0205-4ec8-92f1-2e1f7a40067b" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(1.6 : 1.91169108072917); (0.79 : 1.91169108072917); (0.79 : 1.49169108072917)]" fixedFrom="NotFixed" fixedTo="Caller" TargetRelationshipDomainClassId="e206851f-31ea-4d49-a443-b8115b3e726e" multiplicitySymbol="0..*" treeOrder="0">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="cf8a3a23-80f6-445c-b306-0dad42ceb4d0" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipPortMoniker Id="ebc81b5f-bf0f-48e3-9a91-2e5833df144c" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(2.95 : 1.91169108072917); (3.85 : 1.91169108072917)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="e37b3710-5105-4dea-b3dc-08d96f12af2d" multiplicitySymbol="1..1" treeOrder="0">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="cf8a3a23-80f6-445c-b306-0dad42ceb4d0" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShapeMoniker Id="2f902170-1de4-4618-9f19-8612dffa7abc" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(1.6 : 6.67568359375); (0.79 : 6.67568359375); (0.79 : 6.25568359375)]" fixedFrom="NotFixed" fixedTo="Caller" TargetRelationshipDomainClassId="e206851f-31ea-4d49-a443-b8115b3e726e" multiplicitySymbol="0..*" treeOrder="0">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="1ff7fbd5-9194-4c26-abae-a56e03f11683" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipPortMoniker Id="f37ac5fc-aab7-4270-a38a-ca9822fff893" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(2.95 : 6.67568359375); (3.85 : 6.67568359375)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="e37b3710-5105-4dea-b3dc-08d96f12af2d" multiplicitySymbol="0..*" treeOrder="0">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="1ff7fbd5-9194-4c26-abae-a56e03f11683" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShapeMoniker Id="21cb3996-ad49-42f4-801e-f1ef19a59e01" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(1.6 : 10.6836686197917); (0.79 : 10.6836686197917); (0.79 : 10.2636686197917)]" fixedFrom="NotFixed" fixedTo="Caller" TargetRelationshipDomainClassId="e206851f-31ea-4d49-a443-b8115b3e726e" multiplicitySymbol="0..*" treeOrder="0">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="f3abc0e2-2ff8-4e9c-b667-b2ebdea4d1bb" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipPortMoniker Id="0b8f77df-e4cf-4a44-8b2d-ce3ae4801d17" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(2.95 : 10.6836686197917); (3.85 : 10.6836686197917)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="e37b3710-5105-4dea-b3dc-08d96f12af2d" multiplicitySymbol="0..*" treeOrder="0">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="f3abc0e2-2ff8-4e9c-b667-b2ebdea4d1bb" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShapeMoniker Id="c9248b96-e4a3-42e0-8965-ceef28b24bf8" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(1.6 : 8.67967610677083); (0.79 : 8.67967610677083); (0.79 : 8.25967610677083)]" fixedFrom="NotFixed" fixedTo="Caller" TargetRelationshipDomainClassId="e206851f-31ea-4d49-a443-b8115b3e726e" multiplicitySymbol="0..*" treeOrder="0">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="f8707837-a27c-471b-a1dd-10225b4ae369" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipPortMoniker Id="1668e8dd-dcc1-4d34-a84f-6d8d0567b84d" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(2.95 : 8.67967610677083); (3.85 : 8.67967610677083)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="e37b3710-5105-4dea-b3dc-08d96f12af2d" multiplicitySymbol="0..*" treeOrder="0">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="f8707837-a27c-471b-a1dd-10225b4ae369" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShapeMoniker Id="f5aef7ee-d57f-4afa-bb9d-acc543f9aa24" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(1.6 : 12.6876611328125); (0.79 : 12.6876611328125); (0.79 : 12.2676611328125)]" fixedFrom="NotFixed" fixedTo="Caller" TargetRelationshipDomainClassId="e206851f-31ea-4d49-a443-b8115b3e726e" multiplicitySymbol="0..*" treeOrder="0">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="b114a822-e4dc-453e-94a0-9af980b0c29d" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipPortMoniker Id="b117bc5c-ed35-446d-81f0-5b64b242029a" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(2.95 : 12.6876611328125); (3.85 : 12.6876611328125)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="e37b3710-5105-4dea-b3dc-08d96f12af2d" multiplicitySymbol="0..*" treeOrder="0">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="b114a822-e4dc-453e-94a0-9af980b0c29d" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShapeMoniker Id="a8bc28fc-d7f2-4eaa-9190-3421b4e1739b" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(1.6 : 14.6916536458333); (0.79 : 14.6916536458333); (0.79 : 14.2716536458333)]" fixedFrom="NotFixed" fixedTo="Caller" TargetRelationshipDomainClassId="e206851f-31ea-4d49-a443-b8115b3e726e" multiplicitySymbol="0..*" treeOrder="0">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="18aad532-f85e-49c1-9563-6d241b1cd080" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipPortMoniker Id="df8254ac-99af-4a89-a826-a347c3add259" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector edgePoints="[(2.95 : 14.6916536458333); (3.85 : 14.6916536458333)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="e37b3710-5105-4dea-b3dc-08d96f12af2d" multiplicitySymbol="0..*" treeOrder="0">
+      <relativeChildShapes />
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="18aad532-f85e-49c1-9563-6d241b1cd080" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShapeMoniker Id="868d5cd3-bcf6-4fbe-9e72-b7a01459cb6e" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.RoleConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.MapConnector edgePoints="[(2.16666667163372 : 13.0876611328125); (6.26666667163372 : 1.70108072916667)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="a145acda-53a8-49fe-963a-6040813e7f8b">
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShapeMoniker Id="b90079fd-56eb-4a65-b377-9c0856fabb31" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.GeometryShapeShapeMoniker Id="f6cdc5f1-54d1-4429-8541-1c315e01c670" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.MapConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.MapConnector edgePoints="[(2.95 : 6.50568359375); (6.26666667163372 : 2.88986002604167)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="f17c6989-7cd3-462b-93c7-9418130502e0">
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="1ff7fbd5-9194-4c26-abae-a56e03f11683" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.ConnectorShapeMoniker Id="263fa7cc-b8bf-48d9-a8ec-4d249a6b58db" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.MapConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.MapConnector edgePoints="[(2.95 : 8.50967610677083); (6.26666667163372 : 2.88986002604167)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="f17c6989-7cd3-462b-93c7-9418130502e0">
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="f8707837-a27c-471b-a1dd-10225b4ae369" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.ConnectorShapeMoniker Id="263fa7cc-b8bf-48d9-a8ec-4d249a6b58db" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.MapConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.MapConnector edgePoints="[(2.95 : 10.5136686197917); (6.26666667163372 : 2.88986002604167)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="f17c6989-7cd3-462b-93c7-9418130502e0">
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="f3abc0e2-2ff8-4e9c-b667-b2ebdea4d1bb" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.ConnectorShapeMoniker Id="263fa7cc-b8bf-48d9-a8ec-4d249a6b58db" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.MapConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.MapConnector edgePoints="[(2.95 : 12.5176611328125); (6.26666667163372 : 2.88986002604167)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="f17c6989-7cd3-462b-93c7-9418130502e0">
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="b114a822-e4dc-453e-94a0-9af980b0c29d" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.ConnectorShapeMoniker Id="263fa7cc-b8bf-48d9-a8ec-4d249a6b58db" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.MapConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.MapConnector edgePoints="[(2.95 : 14.5216536458333); (6.26666667163372 : 2.88986002604167)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="f17c6989-7cd3-462b-93c7-9418130502e0">
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.RelationshipShapeMoniker Id="18aad532-f85e-49c1-9563-6d241b1cd080" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.ConnectorShapeMoniker Id="263fa7cc-b8bf-48d9-a8ec-4d249a6b58db" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.MapConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.MapConnector edgePoints="[(2.16666667163372 : 5.63868733723958); (6.26666667163372 : 4.5997900390625)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="a145acda-53a8-49fe-963a-6040813e7f8b">
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShapeMoniker Id="9e4b4710-f921-4197-8999-a3b0c0d137f1" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.GeometryShapeShapeMoniker Id="0b693eed-a2a7-4578-a61c-5d11d508fceb" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.MapConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.MapConnector edgePoints="[(2.16666667163372 : 7.07568359375); (6.26666667163372 : 6.5814111328125)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="a145acda-53a8-49fe-963a-6040813e7f8b">
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShapeMoniker Id="565c9896-8ac3-4175-9388-792ba8bb1692" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.GeometryShapeShapeMoniker Id="e7ff59a6-ae7c-4909-80cb-bc4d6b98888d" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.MapConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.MapConnector edgePoints="[(2.16666667163372 : 9.07967610677083); (6.26666667163372 : 7.96249186197917)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="a145acda-53a8-49fe-963a-6040813e7f8b">
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShapeMoniker Id="0b7a4458-a628-4c21-956b-f02fe4c65c13" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.GeometryShapeShapeMoniker Id="532c8713-d229-4f36-99ae-deee89f76ff5" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.MapConnector>
+    <microsoft.VisualStudio.Modeling.DslDesigner.MapConnector edgePoints="[(2.16666667163372 : 11.0836686197917); (6.26666667163372 : 9.34357259114583)]" fixedFrom="NotFixed" fixedTo="NotFixed" TargetRelationshipDomainClassId="a145acda-53a8-49fe-963a-6040813e7f8b">
+      <nodes>
+        <microsoft.VisualStudio.Modeling.DslDesigner.ClassShapeMoniker Id="5712e636-6028-42b7-96d6-370988798e11" />
+        <microsoft.VisualStudio.Modeling.DslDesigner.GeometryShapeShapeMoniker Id="d3c0d4ea-35c6-465b-8bfe-ca5e5063f1eb" />
+      </nodes>
+    </microsoft.VisualStudio.Modeling.DslDesigner.MapConnector>
+  </nestedChildShapes>
+  <diagramState>
+    <DslDesignerDiagramState>
+      <DomainModelElementTree>
+        <DslDesignerDiagramTree>
+          <Roots>
+            <RootNode Id="18be33e1-496c-48ae-afc2-54768b8d2630">
+              <Class>
+                <DomainClassMoniker Name="/Company.DeliveryLanguage/DeliveryModel" />
+              </Class>
+            </RootNode>
+            <RootNode Id="bf948545-ca4d-44f2-a129-96a45c71bd9c">
+              <Class>
+                <DomainClassMoniker Name="/Company.DeliveryLanguage/Client" />
+              </Class>
+            </RootNode>
+            <RootNode Id="5fb7b06d-be0f-46bf-8419-0d7d093bc03e">
+              <Class>
+                <DomainClassMoniker Name="/Company.DeliveryLanguage/Order" />
+              </Class>
+            </RootNode>
+            <RootNode Id="ecb2329e-99b0-49e9-85a6-d60914293c87">
+              <Class>
+                <DomainClassMoniker Name="/Company.DeliveryLanguage/Warehouse" />
+              </Class>
+            </RootNode>
+            <RootNode Id="73a07c9e-34cb-4653-9a2b-cfdd7defad5c">
+              <Class>
+                <DomainClassMoniker Name="/Company.DeliveryLanguage/Courier" />
+              </Class>
+            </RootNode>
+            <RootNode Id="bf226161-1977-4f7e-8013-d9c5032734cd">
+              <Class>
+                <DomainClassMoniker Name="/Company.DeliveryLanguage/Delivery" />
+              </Class>
+            </RootNode>
+            <RootNode Id="140714be-d9f4-466e-a833-971488661079">
+              <Class>
+                <DomainRelationshipMoniker Name="/Company.DeliveryLanguage/ClientPlacesOrders" />
+              </Class>
+            </RootNode>
+          </Roots>
+          <Arcs>
+            <SourceRoleNode Id="f23271d4-c969-4552-ac3a-1c4be0a3f1af" IsLeaf="true">
+              <Role>
+                <DomainRoleMoniker Name="/Company.DeliveryLanguage/DeliveryModelHasClients/DeliveryModel" />
+              </Role>
+            </SourceRoleNode>
+            <SourceRoleNode Id="adf3ac47-d317-4291-ad93-05f6210421a4" IsLeaf="true">
+              <Role>
+                <DomainRoleMoniker Name="/Company.DeliveryLanguage/DeliveryModelHasWarehoused/DeliveryModel" />
+              </Role>
+            </SourceRoleNode>
+            <SourceRoleNode Id="11fda2a4-0049-47a9-bc65-7913d80bdd5c" IsLeaf="true">
+              <Role>
+                <DomainRoleMoniker Name="/Company.DeliveryLanguage/DeliveryModelHasCouriered/DeliveryModel" />
+              </Role>
+            </SourceRoleNode>
+            <SourceRoleNode Id="c671ed61-eb43-44db-80fd-b8cd986cfc1f" IsLeaf="true">
+              <Role>
+                <DomainRoleMoniker Name="/Company.DeliveryLanguage/DeliveryModelHasDeliveries/DeliveryModel" />
+              </Role>
+            </SourceRoleNode>
+            <SourceRoleNode Id="c47cc0ac-87a6-441b-8f90-f442cd4679d7" IsLeaf="true">
+              <Role>
+                <DomainRoleMoniker Name="/Company.DeliveryLanguage/DeliveryModelHasOrdered/DeliveryModel" />
+              </Role>
+            </SourceRoleNode>
+            <SourceRoleNode Id="acf7f539-d36a-4f90-badc-1f08443376ec" IsLeaf="true">
+              <Role>
+                <DomainRoleMoniker Name="/Company.DeliveryLanguage/ClientPlacesOrders/Client" />
+              </Role>
+            </SourceRoleNode>
+            <SourceRoleNode Id="9e69bc4e-959f-45e6-a04a-5f8cb55c1d61" IsLeaf="true">
+              <Role>
+                <DomainRoleMoniker Name="/Company.DeliveryLanguage/WarehouseStoresOrders/Warehouse" />
+              </Role>
+            </SourceRoleNode>
+            <SourceRoleNode Id="344da0b0-2980-4d91-b7ec-1e5a7d08a9e5" IsLeaf="true">
+              <Role>
+                <DomainRoleMoniker Name="/Company.DeliveryLanguage/OrderHasDelivery/Order" />
+              </Role>
+            </SourceRoleNode>
+            <SourceRoleNode Id="2b649f09-8ec2-4ed3-bd10-6de27b0f73ef" IsLeaf="true">
+              <Role>
+                <DomainRoleMoniker Name="/Company.DeliveryLanguage/CourierPerformsDelivery/Courier" />
+              </Role>
+            </SourceRoleNode>
+            <SourceRoleNode Id="92cda613-5575-47c0-848b-95c11e4e3547" IsLeaf="true">
+              <Role>
+                <DomainRoleMoniker Name="/Company.DeliveryLanguage/DeliveryForClient/Delivery" />
+              </Role>
+            </SourceRoleNode>
+          </Arcs>
+        </DslDesignerDiagramTree>
+      </DomainModelElementTree>
+      <DiagramElementTree>
+        <DslDesignerDiagramTree>
+          <Roots>
+            <RootNode Id="f1c4751e-ce80-4a17-9355-91a7a1e42be8">
+              <Class>
+                <GeometryShapeMoniker Name="/Company.DeliveryLanguage/DeliveryShape" />
+              </Class>
+            </RootNode>
+            <RootNode Id="9e5710a0-e8f4-4a0d-94fb-49b090c63ab6">
+              <Class>
+                <ConnectorMoniker Name="/Company.DeliveryLanguage/DeliveryConnector" />
+              </Class>
+            </RootNode>
+            <RootNode Id="c21f866c-f9e0-4699-a783-9f48a66d6059">
+              <Class>
+                <DiagramMoniker Name="/Company.DeliveryLanguage/DeliveryLanguageDiagram" />
+              </Class>
+            </RootNode>
+            <RootNode Id="8fa47963-475b-4863-a097-1fe7c937f6ea">
+              <Class>
+                <GeometryShapeMoniker Name="/Company.DeliveryLanguage/ClientShape" />
+              </Class>
+            </RootNode>
+            <RootNode Id="2c81e1d1-1808-4834-bcaa-0efd82cfb74f">
+              <Class>
+                <GeometryShapeMoniker Name="/Company.DeliveryLanguage/OrderShape" />
+              </Class>
+            </RootNode>
+            <RootNode Id="d334dc6f-a7eb-48d0-80ff-6e7ad38f0b51">
+              <Class>
+                <GeometryShapeMoniker Name="/Company.DeliveryLanguage/WarehouseShape" />
+              </Class>
+            </RootNode>
+            <RootNode Id="e2ca6c65-8323-4cfd-b8ee-dde8f11c1326">
+              <Class>
+                <GeometryShapeMoniker Name="/Company.DeliveryLanguage/CourierShape" />
+              </Class>
+            </RootNode>
+          </Roots>
+        </DslDesignerDiagramTree>
+      </DiagramElementTree>
+    </DslDesignerDiagramState>
+  </diagramState>
+</microsoft.VisualStudio.Modeling.DslDesigner.DslDesignerDiagram>

@@ -1,0 +1,17 @@
+﻿<!--DSL Tools Language Template-->
+<VSTemplate Version="3.0.0" Type="Item" xmlns="http://schemas.microsoft.com/developer/vstemplate/2005" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<TemplateData>
+		<TemplateID>{4d9a3b1e-7133-4c6a-bb27-4097343a5764}</TemplateID>
+		<Name Package="{6bdeb791-5360-420d-9709-54b8ec39f27e}" ID="103"/>
+		<Description Package="{6bdeb791-5360-420d-9709-54b8ec39f27e}" ID="102"/>
+		<Icon Package="{6bdeb791-5360-420d-9709-54b8ec39f27e}" ID="201" />
+		<ProjectType>VisualBasic</ProjectType>
+		<SortOrder>360</SortOrder>
+		<DefaultName>DeliveryLanguage.dl</DefaultName>
+	</TemplateData>
+	<TemplateContent>
+		<ProjectItem TargetFileName="$fileinputname$.dl">dl.dl</ProjectItem>
+		<ProjectItem TargetFileName="$fileinputname$.dl.diagram">dl.diagram</ProjectItem>
+	</TemplateContent>
+</VSTemplate>
+

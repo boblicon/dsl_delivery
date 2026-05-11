@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<exampleModel xmlns:dm0="http://schemas.microsoft.com/VisualStudio/2008/DslTools/Core" dslVersion="1.0.0.0" Id="36a78650-374b-48c9-8ce2-317508a179cb" xmlns="http://schemas.microsoft.com/dsltools/DeliveryLanguage">
+  <elements>
+    <exampleElement Id="50461d0e-ca0a-47ba-9a3b-232494eb9998" name="ExampleElement1">
+      <targets>
+        <exampleElementMoniker name="/36a78650-374b-48c9-8ce2-317508a179cb/ExampleElement2" />
+      </targets>
+    </exampleElement>
+    <exampleElement Id="2c5772ae-1f3e-4095-b5d7-259d30b41d3b" name="ExampleElement2" />
+  </elements>
+</exampleModel>

@@ -1,0 +1,919 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Company.DeliveryLanguage.DeliveryLanguageDomainModel.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryLanguage</value>
+    <comment>Description for DslLibrary &apos;DeliveryLanguage&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryLanguageDomainModel.DisplayName" xml:space="preserve">
+    <value>DeliveryLanguage</value>
+    <comment>DisplayName for DslLibrary &apos;DeliveryLanguage&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModel.Description" xml:space="preserve">
+    <value>The root in which all other elements are embedded. Appears as a diagram.</value>
+    <comment>Description for DomainClass &apos;DeliveryModel&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModel.DisplayName" xml:space="preserve">
+    <value>Delivery Model</value>
+    <comment>DisplayName for DomainClass &apos;DeliveryModel&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModel/Name.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryModel.Name</value>
+    <comment>Description for DomainProperty &apos;Name&apos; on DomainClass &apos;DeliveryModel&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModel/Name.DisplayName" xml:space="preserve">
+    <value>Name</value>
+    <comment>DisplayName for DomainProperty &apos;Name&apos; on DomainClass &apos;DeliveryModel&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Client.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.Client</value>
+    <comment>Description for DomainClass &apos;Client&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Client.DisplayName" xml:space="preserve">
+    <value>Client</value>
+    <comment>DisplayName for DomainClass &apos;Client&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Client/Name.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.Client.Name</value>
+    <comment>Description for DomainProperty &apos;Name&apos; on DomainClass &apos;Client&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Client/Name.DisplayName" xml:space="preserve">
+    <value>Name</value>
+    <comment>DisplayName for DomainProperty &apos;Name&apos; on DomainClass &apos;Client&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Client/Address.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.Client.Address</value>
+    <comment>Description for DomainProperty &apos;Address&apos; on DomainClass &apos;Client&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Client/Address.DisplayName" xml:space="preserve">
+    <value>Address</value>
+    <comment>DisplayName for DomainProperty &apos;Address&apos; on DomainClass &apos;Client&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Order.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.Order</value>
+    <comment>Description for DomainClass &apos;Order&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Order.DisplayName" xml:space="preserve">
+    <value>Order</value>
+    <comment>DisplayName for DomainClass &apos;Order&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Order/Number.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.Order.Number</value>
+    <comment>Description for DomainProperty &apos;Number&apos; on DomainClass &apos;Order&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Order/Number.DisplayName" xml:space="preserve">
+    <value>Number</value>
+    <comment>DisplayName for DomainProperty &apos;Number&apos; on DomainClass &apos;Order&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Order/Status.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.Order.Status</value>
+    <comment>Description for DomainProperty &apos;Status&apos; on DomainClass &apos;Order&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Order/Status.DisplayName" xml:space="preserve">
+    <value>Status</value>
+    <comment>DisplayName for DomainProperty &apos;Status&apos; on DomainClass &apos;Order&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Warehouse.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.Warehouse</value>
+    <comment>Description for DomainClass &apos;Warehouse&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Warehouse.DisplayName" xml:space="preserve">
+    <value>Warehouse</value>
+    <comment>DisplayName for DomainClass &apos;Warehouse&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Warehouse/Name.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.Warehouse.Name</value>
+    <comment>Description for DomainProperty &apos;Name&apos; on DomainClass &apos;Warehouse&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Warehouse/Name.DisplayName" xml:space="preserve">
+    <value>Name</value>
+    <comment>DisplayName for DomainProperty &apos;Name&apos; on DomainClass &apos;Warehouse&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Warehouse/Capacity.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.Warehouse.Capacity</value>
+    <comment>Description for DomainProperty &apos;Capacity&apos; on DomainClass &apos;Warehouse&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Warehouse/Capacity.DisplayName" xml:space="preserve">
+    <value>Capacity</value>
+    <comment>DisplayName for DomainProperty &apos;Capacity&apos; on DomainClass &apos;Warehouse&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Courier.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.Courier</value>
+    <comment>Description for DomainClass &apos;Courier&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Courier.DisplayName" xml:space="preserve">
+    <value>Courier</value>
+    <comment>DisplayName for DomainClass &apos;Courier&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Courier/Name.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.Courier.Name</value>
+    <comment>Description for DomainProperty &apos;Name&apos; on DomainClass &apos;Courier&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Courier/Name.DisplayName" xml:space="preserve">
+    <value>Name</value>
+    <comment>DisplayName for DomainProperty &apos;Name&apos; on DomainClass &apos;Courier&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Courier/TransportType.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.Courier.Transport Type</value>
+    <comment>Description for DomainProperty &apos;TransportType&apos; on DomainClass &apos;Courier&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Courier/TransportType.DisplayName" xml:space="preserve">
+    <value>Transport Type</value>
+    <comment>DisplayName for DomainProperty &apos;TransportType&apos; on DomainClass &apos;Courier&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Delivery.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.Delivery</value>
+    <comment>Description for DomainClass &apos;Delivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Delivery.DisplayName" xml:space="preserve">
+    <value>Delivery</value>
+    <comment>DisplayName for DomainClass &apos;Delivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Delivery/Status.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.Delivery.Status</value>
+    <comment>Description for DomainProperty &apos;Status&apos; on DomainClass &apos;Delivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Delivery/Status.DisplayName" xml:space="preserve">
+    <value>Status</value>
+    <comment>DisplayName for DomainProperty &apos;Status&apos; on DomainClass &apos;Delivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Delivery/PlannedTime.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.Delivery.Planned Time</value>
+    <comment>Description for DomainProperty &apos;PlannedTime&apos; on DomainClass &apos;Delivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.Delivery/PlannedTime.DisplayName" xml:space="preserve">
+    <value>Planned Time</value>
+    <comment>DisplayName for DomainProperty &apos;PlannedTime&apos; on DomainClass &apos;Delivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasClients.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryModelHasClients</value>
+    <comment>Description for DomainClass &apos;DeliveryModelHasClients&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasClients.DisplayName" xml:space="preserve">
+    <value>Delivery Model Has Clients</value>
+    <comment>DisplayName for DomainClass &apos;DeliveryModelHasClients&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasClients/DeliveryModel.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryModelHasClients.DeliveryModel</value>
+    <comment>Description for DomainRole &apos;DeliveryModel&apos; on DomainRelationship &apos;DeliveryModelHasClients&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasClients/DeliveryModel.DisplayName" xml:space="preserve">
+    <value>Delivery Model</value>
+    <comment>DisplayName for DomainRole &apos;DeliveryModel&apos; on DomainRelationship &apos;DeliveryModelHasClients&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasClients/DeliveryModel.PropertyDisplayName" xml:space="preserve">
+    <value>Clients</value>
+    <comment>PropertyDisplayName for DomainRole &apos;DeliveryModel&apos; on DomainRelationship &apos;DeliveryModelHasClients&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasClients/Client.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryModelHasClients.Client</value>
+    <comment>Description for DomainRole &apos;Client&apos; on DomainRelationship &apos;DeliveryModelHasClients&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasClients/Client.DisplayName" xml:space="preserve">
+    <value>Client</value>
+    <comment>DisplayName for DomainRole &apos;Client&apos; on DomainRelationship &apos;DeliveryModelHasClients&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasClients/Client.PropertyDisplayName" xml:space="preserve">
+    <value>Delivery Model</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Client&apos; on DomainRelationship &apos;DeliveryModelHasClients&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasWarehoused.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryModelHasWarehoused</value>
+    <comment>Description for DomainClass &apos;DeliveryModelHasWarehoused&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasWarehoused.DisplayName" xml:space="preserve">
+    <value>Delivery Model Has Warehoused</value>
+    <comment>DisplayName for DomainClass &apos;DeliveryModelHasWarehoused&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasWarehoused/DeliveryModel.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryModelHasWarehoused.DeliveryModel</value>
+    <comment>Description for DomainRole &apos;DeliveryModel&apos; on DomainRelationship &apos;DeliveryModelHasWarehoused&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasWarehoused/DeliveryModel.DisplayName" xml:space="preserve">
+    <value>Delivery Model</value>
+    <comment>DisplayName for DomainRole &apos;DeliveryModel&apos; on DomainRelationship &apos;DeliveryModelHasWarehoused&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasWarehoused/DeliveryModel.PropertyDisplayName" xml:space="preserve">
+    <value>Warehoused</value>
+    <comment>PropertyDisplayName for DomainRole &apos;DeliveryModel&apos; on DomainRelationship &apos;DeliveryModelHasWarehoused&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasWarehoused/Warehouse.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryModelHasWarehoused.Warehouse</value>
+    <comment>Description for DomainRole &apos;Warehouse&apos; on DomainRelationship &apos;DeliveryModelHasWarehoused&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasWarehoused/Warehouse.DisplayName" xml:space="preserve">
+    <value>Warehouse</value>
+    <comment>DisplayName for DomainRole &apos;Warehouse&apos; on DomainRelationship &apos;DeliveryModelHasWarehoused&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasWarehoused/Warehouse.PropertyDisplayName" xml:space="preserve">
+    <value>Delivery Model</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Warehouse&apos; on DomainRelationship &apos;DeliveryModelHasWarehoused&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasCouriered.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryModelHasCouriered</value>
+    <comment>Description for DomainClass &apos;DeliveryModelHasCouriered&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasCouriered.DisplayName" xml:space="preserve">
+    <value>Delivery Model Has Couriered</value>
+    <comment>DisplayName for DomainClass &apos;DeliveryModelHasCouriered&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasCouriered/DeliveryModel.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryModelHasCouriered.DeliveryModel</value>
+    <comment>Description for DomainRole &apos;DeliveryModel&apos; on DomainRelationship &apos;DeliveryModelHasCouriered&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasCouriered/DeliveryModel.DisplayName" xml:space="preserve">
+    <value>Delivery Model</value>
+    <comment>DisplayName for DomainRole &apos;DeliveryModel&apos; on DomainRelationship &apos;DeliveryModelHasCouriered&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasCouriered/DeliveryModel.PropertyDisplayName" xml:space="preserve">
+    <value>Couriered</value>
+    <comment>PropertyDisplayName for DomainRole &apos;DeliveryModel&apos; on DomainRelationship &apos;DeliveryModelHasCouriered&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasCouriered/Courier.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryModelHasCouriered.Courier</value>
+    <comment>Description for DomainRole &apos;Courier&apos; on DomainRelationship &apos;DeliveryModelHasCouriered&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasCouriered/Courier.DisplayName" xml:space="preserve">
+    <value>Courier</value>
+    <comment>DisplayName for DomainRole &apos;Courier&apos; on DomainRelationship &apos;DeliveryModelHasCouriered&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasCouriered/Courier.PropertyDisplayName" xml:space="preserve">
+    <value>Delivery Model</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Courier&apos; on DomainRelationship &apos;DeliveryModelHasCouriered&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasDeliveries.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryModelHasDeliveries</value>
+    <comment>Description for DomainClass &apos;DeliveryModelHasDeliveries&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasDeliveries.DisplayName" xml:space="preserve">
+    <value>Delivery Model Has Deliveries</value>
+    <comment>DisplayName for DomainClass &apos;DeliveryModelHasDeliveries&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasDeliveries/DeliveryModel.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryModelHasDeliveries.DeliveryModel</value>
+    <comment>Description for DomainRole &apos;DeliveryModel&apos; on DomainRelationship &apos;DeliveryModelHasDeliveries&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasDeliveries/DeliveryModel.DisplayName" xml:space="preserve">
+    <value>Delivery Model</value>
+    <comment>DisplayName for DomainRole &apos;DeliveryModel&apos; on DomainRelationship &apos;DeliveryModelHasDeliveries&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasDeliveries/DeliveryModel.PropertyDisplayName" xml:space="preserve">
+    <value>Deliveries</value>
+    <comment>PropertyDisplayName for DomainRole &apos;DeliveryModel&apos; on DomainRelationship &apos;DeliveryModelHasDeliveries&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasDeliveries/Delivery.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryModelHasDeliveries.Delivery</value>
+    <comment>Description for DomainRole &apos;Delivery&apos; on DomainRelationship &apos;DeliveryModelHasDeliveries&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasDeliveries/Delivery.DisplayName" xml:space="preserve">
+    <value>Delivery</value>
+    <comment>DisplayName for DomainRole &apos;Delivery&apos; on DomainRelationship &apos;DeliveryModelHasDeliveries&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasDeliveries/Delivery.PropertyDisplayName" xml:space="preserve">
+    <value>Delivery Model</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Delivery&apos; on DomainRelationship &apos;DeliveryModelHasDeliveries&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasOrdered.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryModelHasOrdered</value>
+    <comment>Description for DomainClass &apos;DeliveryModelHasOrdered&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasOrdered.DisplayName" xml:space="preserve">
+    <value>Delivery Model Has Ordered</value>
+    <comment>DisplayName for DomainClass &apos;DeliveryModelHasOrdered&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasOrdered/DeliveryModel.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryModelHasOrdered.DeliveryModel</value>
+    <comment>Description for DomainRole &apos;DeliveryModel&apos; on DomainRelationship &apos;DeliveryModelHasOrdered&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasOrdered/DeliveryModel.DisplayName" xml:space="preserve">
+    <value>Delivery Model</value>
+    <comment>DisplayName for DomainRole &apos;DeliveryModel&apos; on DomainRelationship &apos;DeliveryModelHasOrdered&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasOrdered/DeliveryModel.PropertyDisplayName" xml:space="preserve">
+    <value>Ordered</value>
+    <comment>PropertyDisplayName for DomainRole &apos;DeliveryModel&apos; on DomainRelationship &apos;DeliveryModelHasOrdered&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasOrdered/Order.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryModelHasOrdered.Order</value>
+    <comment>Description for DomainRole &apos;Order&apos; on DomainRelationship &apos;DeliveryModelHasOrdered&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasOrdered/Order.DisplayName" xml:space="preserve">
+    <value>Order</value>
+    <comment>DisplayName for DomainRole &apos;Order&apos; on DomainRelationship &apos;DeliveryModelHasOrdered&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryModelHasOrdered/Order.PropertyDisplayName" xml:space="preserve">
+    <value>Delivery Model</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Order&apos; on DomainRelationship &apos;DeliveryModelHasOrdered&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.ClientPlacesOrders.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.ClientPlacesOrders</value>
+    <comment>Description for DomainClass &apos;ClientPlacesOrders&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.ClientPlacesOrders.DisplayName" xml:space="preserve">
+    <value>Client Places Orders</value>
+    <comment>DisplayName for DomainClass &apos;ClientPlacesOrders&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.ClientPlacesOrders/Client.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.ClientPlacesOrders.Client</value>
+    <comment>Description for DomainRole &apos;Client&apos; on DomainRelationship &apos;ClientPlacesOrders&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.ClientPlacesOrders/Client.DisplayName" xml:space="preserve">
+    <value>Client</value>
+    <comment>DisplayName for DomainRole &apos;Client&apos; on DomainRelationship &apos;ClientPlacesOrders&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.ClientPlacesOrders/Client.PropertyDisplayName" xml:space="preserve">
+    <value>Placed Orders</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Client&apos; on DomainRelationship &apos;ClientPlacesOrders&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.ClientPlacesOrders/Order.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.ClientPlacesOrders.Order</value>
+    <comment>Description for DomainRole &apos;Order&apos; on DomainRelationship &apos;ClientPlacesOrders&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.ClientPlacesOrders/Order.DisplayName" xml:space="preserve">
+    <value>Order</value>
+    <comment>DisplayName for DomainRole &apos;Order&apos; on DomainRelationship &apos;ClientPlacesOrders&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.ClientPlacesOrders/Order.PropertyDisplayName" xml:space="preserve">
+    <value>Customer</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Order&apos; on DomainRelationship &apos;ClientPlacesOrders&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.WarehouseStoresOrders.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.WarehouseStoresOrders</value>
+    <comment>Description for DomainClass &apos;WarehouseStoresOrders&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.WarehouseStoresOrders.DisplayName" xml:space="preserve">
+    <value>Warehouse Stores Orders</value>
+    <comment>DisplayName for DomainClass &apos;WarehouseStoresOrders&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.WarehouseStoresOrders/Warehouse.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.WarehouseStoresOrders.Warehouse</value>
+    <comment>Description for DomainRole &apos;Warehouse&apos; on DomainRelationship &apos;WarehouseStoresOrders&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.WarehouseStoresOrders/Warehouse.DisplayName" xml:space="preserve">
+    <value>Warehouse</value>
+    <comment>DisplayName for DomainRole &apos;Warehouse&apos; on DomainRelationship &apos;WarehouseStoresOrders&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.WarehouseStoresOrders/Warehouse.PropertyDisplayName" xml:space="preserve">
+    <value>Ordered</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Warehouse&apos; on DomainRelationship &apos;WarehouseStoresOrders&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.WarehouseStoresOrders/Order.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.WarehouseStoresOrders.Order</value>
+    <comment>Description for DomainRole &apos;Order&apos; on DomainRelationship &apos;WarehouseStoresOrders&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.WarehouseStoresOrders/Order.DisplayName" xml:space="preserve">
+    <value>Order</value>
+    <comment>DisplayName for DomainRole &apos;Order&apos; on DomainRelationship &apos;WarehouseStoresOrders&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.WarehouseStoresOrders/Order.PropertyDisplayName" xml:space="preserve">
+    <value>Warehoused</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Order&apos; on DomainRelationship &apos;WarehouseStoresOrders&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.OrderHasDelivery.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.OrderHasDelivery</value>
+    <comment>Description for DomainClass &apos;OrderHasDelivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.OrderHasDelivery.DisplayName" xml:space="preserve">
+    <value>Order Has Delivery</value>
+    <comment>DisplayName for DomainClass &apos;OrderHasDelivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.OrderHasDelivery/Order.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.OrderHasDelivery.Order</value>
+    <comment>Description for DomainRole &apos;Order&apos; on DomainRelationship &apos;OrderHasDelivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.OrderHasDelivery/Order.DisplayName" xml:space="preserve">
+    <value>Order</value>
+    <comment>DisplayName for DomainRole &apos;Order&apos; on DomainRelationship &apos;OrderHasDelivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.OrderHasDelivery/Order.PropertyDisplayName" xml:space="preserve">
+    <value>Deliveries</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Order&apos; on DomainRelationship &apos;OrderHasDelivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.OrderHasDelivery/Delivery.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.OrderHasDelivery.Delivery</value>
+    <comment>Description for DomainRole &apos;Delivery&apos; on DomainRelationship &apos;OrderHasDelivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.OrderHasDelivery/Delivery.DisplayName" xml:space="preserve">
+    <value>Delivery</value>
+    <comment>DisplayName for DomainRole &apos;Delivery&apos; on DomainRelationship &apos;OrderHasDelivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.OrderHasDelivery/Delivery.PropertyDisplayName" xml:space="preserve">
+    <value>Ordered</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Delivery&apos; on DomainRelationship &apos;OrderHasDelivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.CourierPerformsDelivery.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.CourierPerformsDelivery</value>
+    <comment>Description for DomainClass &apos;CourierPerformsDelivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.CourierPerformsDelivery.DisplayName" xml:space="preserve">
+    <value>Courier Performs Delivery</value>
+    <comment>DisplayName for DomainClass &apos;CourierPerformsDelivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.CourierPerformsDelivery/Courier.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.CourierPerformsDelivery.Courier</value>
+    <comment>Description for DomainRole &apos;Courier&apos; on DomainRelationship &apos;CourierPerformsDelivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.CourierPerformsDelivery/Courier.DisplayName" xml:space="preserve">
+    <value>Courier</value>
+    <comment>DisplayName for DomainRole &apos;Courier&apos; on DomainRelationship &apos;CourierPerformsDelivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.CourierPerformsDelivery/Courier.PropertyDisplayName" xml:space="preserve">
+    <value>Assigned Deliveries</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Courier&apos; on DomainRelationship &apos;CourierPerformsDelivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.CourierPerformsDelivery/Delivery.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.CourierPerformsDelivery.Delivery</value>
+    <comment>Description for DomainRole &apos;Delivery&apos; on DomainRelationship &apos;CourierPerformsDelivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.CourierPerformsDelivery/Delivery.DisplayName" xml:space="preserve">
+    <value>Delivery</value>
+    <comment>DisplayName for DomainRole &apos;Delivery&apos; on DomainRelationship &apos;CourierPerformsDelivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.CourierPerformsDelivery/Delivery.PropertyDisplayName" xml:space="preserve">
+    <value>Courier Ref</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Delivery&apos; on DomainRelationship &apos;CourierPerformsDelivery&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryForClient.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryForClient</value>
+    <comment>Description for DomainClass &apos;DeliveryForClient&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryForClient.DisplayName" xml:space="preserve">
+    <value>Delivery For Client</value>
+    <comment>DisplayName for DomainClass &apos;DeliveryForClient&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryForClient/Delivery.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryForClient.Delivery</value>
+    <comment>Description for DomainRole &apos;Delivery&apos; on DomainRelationship &apos;DeliveryForClient&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryForClient/Delivery.DisplayName" xml:space="preserve">
+    <value>Delivery</value>
+    <comment>DisplayName for DomainRole &apos;Delivery&apos; on DomainRelationship &apos;DeliveryForClient&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryForClient/Delivery.PropertyDisplayName" xml:space="preserve">
+    <value>Clients</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Delivery&apos; on DomainRelationship &apos;DeliveryForClient&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryForClient/Client.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryForClient.Client</value>
+    <comment>Description for DomainRole &apos;Client&apos; on DomainRelationship &apos;DeliveryForClient&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryForClient/Client.DisplayName" xml:space="preserve">
+    <value>Client</value>
+    <comment>DisplayName for DomainRole &apos;Client&apos; on DomainRelationship &apos;DeliveryForClient&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryForClient/Client.PropertyDisplayName" xml:space="preserve">
+    <value>Deliveries</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Client&apos; on DomainRelationship &apos;DeliveryForClient&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryShape.Description" xml:space="preserve">
+    <value>Shape used to represent ExampleElements on a Diagram.</value>
+    <comment>Description for DomainClass &apos;DeliveryShape&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryShape.DisplayName" xml:space="preserve">
+    <value>Delivery Shape</value>
+    <comment>DisplayName for DomainClass &apos;DeliveryShape&apos;</comment>
+  </data>
+  <data name="DeliveryShapeNameDecoratorDefaultText" xml:space="preserve">
+    <value>NameDecorator</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.ClientShape.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.ClientShape</value>
+    <comment>Description for DomainClass &apos;ClientShape&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.ClientShape.DisplayName" xml:space="preserve">
+    <value>Client Shape</value>
+    <comment>DisplayName for DomainClass &apos;ClientShape&apos;</comment>
+  </data>
+  <data name="ClientShapeClientDecoratorDefaultText" xml:space="preserve">
+    <value>ClientDecorator</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.OrderShape.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.OrderShape</value>
+    <comment>Description for DomainClass &apos;OrderShape&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.OrderShape.DisplayName" xml:space="preserve">
+    <value>Order Shape</value>
+    <comment>DisplayName for DomainClass &apos;OrderShape&apos;</comment>
+  </data>
+  <data name="OrderShapeOrderDecoratorDefaultText" xml:space="preserve">
+    <value>OrderDecorator</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.WarehouseShape.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.WarehouseShape</value>
+    <comment>Description for DomainClass &apos;WarehouseShape&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.WarehouseShape.DisplayName" xml:space="preserve">
+    <value>Warehouse Shape</value>
+    <comment>DisplayName for DomainClass &apos;WarehouseShape&apos;</comment>
+  </data>
+  <data name="WarehouseShapeWarehouseDecoratorDefaultText" xml:space="preserve">
+    <value>WarehouseDecorator</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.CourierShape.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.CourierShape</value>
+    <comment>Description for DomainClass &apos;CourierShape&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.CourierShape.DisplayName" xml:space="preserve">
+    <value>Courier Shape</value>
+    <comment>DisplayName for DomainClass &apos;CourierShape&apos;</comment>
+  </data>
+  <data name="CourierShapeCourierDecoratorDefaultText" xml:space="preserve">
+    <value>CourierDecorator</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryConnector.Description" xml:space="preserve">
+    <value>Connector between the ExampleShapes. Represents ExampleRelationships on the Diagram.</value>
+    <comment>Description for DomainClass &apos;DeliveryConnector&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryConnector.DisplayName" xml:space="preserve">
+    <value>Delivery Connector</value>
+    <comment>DisplayName for DomainClass &apos;DeliveryConnector&apos;</comment>
+  </data>
+  <data name="FormatList" xml:space="preserve">
+    <value>DeliveryLanguage (*.dl)|*.dl</value>
+    <comment>A list of file format specifiers for the Save dialog box</comment>
+  </data>
+  <data name="ModelExplorerTitle" xml:space="preserve">
+    <value>DeliveryLanguage Explorer</value>
+    <comment>Model Explorer Toolwindow title</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryLanguageDiagram.Description" xml:space="preserve">
+    <value>Description for Company.DeliveryLanguage.DeliveryLanguageDiagram</value>
+    <comment>Description for DomainClass &apos;DeliveryLanguageDiagram&apos;</comment>
+  </data>
+  <data name="Company.DeliveryLanguage.DeliveryLanguageDiagram.DisplayName" xml:space="preserve">
+    <value>Minimal Language Diagram</value>
+    <comment>DisplayName for DomainClass &apos;DeliveryLanguageDiagram&apos;</comment>
+  </data>
+  <data name="DeliveryLanguageToolboxTab" xml:space="preserve">
+    <value>DeliveryLanguage</value>
+    <comment>Toolbox item tab name</comment>
+  </data>
+  <data name="ClientToolToolboxItem" xml:space="preserve">
+    <value>ClientTool</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="ClientToolToolboxTooltip" xml:space="preserve">
+    <value>Client Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="OrderToolToolboxItem" xml:space="preserve">
+    <value>OrderTool</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="OrderToolToolboxTooltip" xml:space="preserve">
+    <value>Order Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="WarehouseToolToolboxItem" xml:space="preserve">
+    <value>WarehouseTool</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="WarehouseToolToolboxTooltip" xml:space="preserve">
+    <value>Warehouse Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="CourierToolToolboxItem" xml:space="preserve">
+    <value>CourierTool</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="CourierToolToolboxTooltip" xml:space="preserve">
+    <value>Courier Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="DeliveryToolToolboxItem" xml:space="preserve">
+    <value>DeliveryTool</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="DeliveryToolToolboxTooltip" xml:space="preserve">
+    <value>Delivery Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="ClientPlacesOrdersToolToolboxItem" xml:space="preserve">
+    <value>ClientPlacesOrdersTool</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="ClientPlacesOrdersToolToolboxTooltip" xml:space="preserve">
+    <value>Client Places Orders Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="WarehouseStoresOrdersToolToolboxItem" xml:space="preserve">
+    <value>WarehouseStoresOrdersTool</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="WarehouseStoresOrdersToolToolboxTooltip" xml:space="preserve">
+    <value>Warehouse Stores Orders Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="OrderHasDeliveryToolToolboxItem" xml:space="preserve">
+    <value>OrderHasDeliveryTool</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="OrderHasDeliveryToolToolboxTooltip" xml:space="preserve">
+    <value>Order Has Delivery Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="CourierPerformsDeliveryToolToolboxItem" xml:space="preserve">
+    <value>CourierPerformsDeliveryTool</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="CourierPerformsDeliveryToolToolboxTooltip" xml:space="preserve">
+    <value>Courier Performs Delivery Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="DeliveryForClientToolToolboxItem" xml:space="preserve">
+    <value>DeliveryForClientTool</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="DeliveryForClientToolToolboxTooltip" xml:space="preserve">
+    <value>Delivery For Client Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="UnresolvedToolboxItem" xml:space="preserve">
+    <value>ToolboxItem {0} was not found</value>
+    <comment>Invalid toolId</comment>
+  </data>
+  <data name="UnsupportedToolboxFormat" xml:space="preserve">
+    <value>Unsupported toolbox format: {0}</value>
+    <comment>Unsupported format Id</comment>
+  </data>
+  <data name="UnrecognizedElementType" xml:space="preserve">
+    <value>ElementType {0} is not recognized as a type of domain class which belongs to this domain model.</value>
+    <comment>Incorrect ElementType passed in to Model.CreateElement method</comment>
+  </data>
+  <data name="UnrecognizedElementLinkType" xml:space="preserve">
+    <value>ElementLinkType {0} is not recognized as a type of domain relationship which belongs to this domain model.</value>
+    <comment>Incorrect ElementLinkType passed in to Model.CreateElementLink method</comment>
+  </data>
+  <data name="AmbiguousSchema" xml:space="preserve">
+    <value>More than one schema found for target namespace &apos;{0}&apos;, use the first one at &apos;{1}&apos;.</value>
+    <comment>Serialization Warning: AmbiguousSchema</comment>
+  </data>
+  <data name="ExpectingFullFormRelationship" xml:space="preserve">
+    <value>Element &apos;{0}&apos; is treated as the target role-player of a relationship &apos;{1}&apos; instance, which should be serialized in full-form.</value>
+    <comment>Serialization Warning: ExpectingFullFormRelationship</comment>
+  </data>
+  <data name="ExpectingShortFormRelationship" xml:space="preserve">
+    <value>Instances of relationship &apos;{0}&apos; should be serialized in short-form.</value>
+    <comment>Serialization Warning: ExpectingShortFormRelationship</comment>
+  </data>
+  <data name="IgnoredPropertyValue" xml:space="preserve">
+    <value>Invalid property value &apos;{0}&apos; for property &apos;{1}&apos; with type &apos;{2}&apos;, ignored.</value>
+    <comment>Serialization Warning: IgnoredPropertyValue</comment>
+  </data>
+  <data name="MissingId" xml:space="preserve">
+    <value>Missing &apos;Id&apos; attribute, a new Guid &apos;{0}&apos; is auto-generated.</value>
+    <comment>Serialization Warning: MissingId</comment>
+  </data>
+  <data name="MonikerResolvedToDuplicateLink" xml:space="preserve">
+    <value>Resolving moniker &apos;{0}&apos; causes a duplicate link to be created, so the link and the moniker are ignored.</value>
+    <comment>Serialization Warning: MonikerResolvedToDuplicateLink</comment>
+  </data>
+  <data name="NoSchema" xml:space="preserve">
+    <value>Cannot find a schema that defines target namespace &apos;{0}&apos;, schema validation skipped.</value>
+    <comment>Serialization Warning: NoSchema</comment>
+  </data>
+  <data name="UnexpectedXmlElement" xml:space="preserve">
+    <value>Unexpected XML element &apos;{0}&apos;, ignored.</value>
+    <comment>Serialization Warning: UnexpectedXmlElement</comment>
+  </data>
+  <data name="AmbiguousMoniker" xml:space="preserve">
+    <value>Ambiguous moniker &apos;{0}&apos; encountered. It is used for both &apos;{1}&apos; and &apos;{2}&apos;.</value>
+    <comment>Serialization Error: AmbiguousMoniker</comment>
+  </data>
+  <data name="CannotMonikerizeElement" xml:space="preserve">
+    <value>Instances of DomainClass &apos;{0}&apos; cannot be serialized as a moniker.
+A DomainClass can be serialized as a moniker only if 
+1) it has a defined/inherited DomainProperty marked as IsMonikerKey=true, or 
+2) it is marked/inherited with SerializeId=true.</value>
+    <comment>Serialization Error: CannotMonikerizeElement</comment>
+  </data>
+  <data name="CannotOpenDocument" xml:space="preserve">
+    <value>Error encountered, check Error List window for details.</value>
+    <comment>Serialization Error: CannotOpenDocument</comment>
+  </data>
+  <data name="CannotSaveDocument" xml:space="preserve">
+    <value>Error encountered, check Error List window for details.</value>
+    <comment>Serialization Error: CannotSaveDocument</comment>
+  </data>
+  <data name="DanglingRelationship" xml:space="preserve">
+    <value>Relationship &apos;{0}&apos; instance is missing target role-player.</value>
+    <comment>Serialization Error: DanglingRelationship</comment>
+  </data>
+  <data name="InvalidPropertyValue" xml:space="preserve">
+    <value>Invalid property value &apos;{0}&apos; for property &apos;{1}&apos; with type &apos;{2}&apos;.</value>
+    <comment>Serialization Error: InvalidPropertyValue</comment>
+  </data>
+  <data name="MissingMoniker" xml:space="preserve">
+    <value>Missing moniker. A moniker is expected in attribute &apos;{0}&apos;.</value>
+    <comment>Serialization Error: MissingMoniker</comment>
+  </data>
+  <data name="MissingTransaction" xml:space="preserve">
+    <value>This must be called within the context of an active transaction.</value>
+    <comment>Serialization Error: MissingTransaction</comment>
+  </data>
+  <data name="UnresolvedMoniker" xml:space="preserve">
+    <value>Cannot resolve moniker &apos;{0}&apos;.</value>
+    <comment>Serialization Error: UnresolvedMoniker</comment>
+  </data>
+  <data name="VersionMismatch" xml:space="preserve">
+    <value>Unsupported version &apos;{0}&apos;, can only support &apos;{1}&apos;.</value>
+    <comment>Serialization Error: VersionMismatch</comment>
+  </data>
+  <data name="CannotCloseExistingDiagramDocument" xml:space="preserve">
+    <value>Diagram file &apos;{0}&apos; cannot be closed.</value>
+    <comment>User cancel closing diagram file. Hence, the DSL model file cannot be opened</comment>
+  </data>
+  <data name="BindingErrorOccurred" xml:space="preserve">
+    <value>Extensions for this designer may not be found as a MEF binding error has occurred. The error that occurred was:
+{0}</value>
+    <comment>MEF binding error occurred - exception message being logged in the error window so the user is aware.</comment>
+  </data>
+  <data name="InvalidSaveRootElementType" xml:space="preserve">
+    <value>&apos;{0}&apos; is not a valid root element type.</value>
+    <comment>Exception message used if an invalid root element type is passed to IDomainModelSerializer.SaveModel / SaveModelAndDiagram</comment>
+  </data>
+  <data name="InvalidSaveDiagramType" xml:space="preserve">
+    <value>&apos;{0}&apos; is not a valid diagram type.</value>
+    <comment>Exception message used if an invalid diagram type is passed to IDomainModelSerializer.SaveModelAndDiagram</comment>
+  </data>
+  <data name="MinimumMultiplicityMissingLink" xml:space="preserve">
+    <value>{0} {1} has no {2}.</value>
+    <comment>Multiplicity underflow validation.</comment>
+  </data>
+  <data name="SaveOperationCancelled" xml:space="preserve">
+    <value>Save operation cancelled.</value>
+    <comment>Message when save is cancelled on validation errors</comment>
+  </data>
+  <data name="SaveValidationFailed" xml:space="preserve">
+    <value>There were validation errors, continue save?</value>
+    <comment>Message when validation errors are found on save</comment>
+  </data>
+  <data name="UnloadableSaveValidationFailed" xml:space="preserve">
+    <value>There were validation errors. Continuing to save may cause the file to become unloadable, do you want to continue?</value>
+    <comment>Message when validation errors are found on save that will cause file to become unloadable</comment>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="ClientToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\..\..\709610 (1).bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="OrderToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\..\..\images.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="WarehouseToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\..\..\warehouse-logistics-black-icon-png-701751695035156ykk3vmyegz.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="CourierToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\..\..\284-2847379_delivery-man-free-icon-courier-icon.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="DeliveryToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\..\..\fast-delivery-icon-vector-illustration-food-delivery-png-735811696674157cq7mapoafc.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="ClientPlacesOrdersToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\..\..\1383027.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="WarehouseStoresOrdersToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\..\..\1383027.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="OrderHasDeliveryToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\..\..\1383027.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="CourierPerformsDeliveryToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\..\..\1383027.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="DeliveryForClientToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\..\..\1383027.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+</root>
+
+

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<deliveryLanguageDiagram dslVersion="1.0.0.0" Id="4e15f87c-5630-41fb-9a9d-27e6dadd2e16" absoluteBounds="0, 0, 11, 8.5" name="Sample">
+  <exampleModelMoniker Id="36a78650-374b-48c9-8ce2-317508a179cb" />
+  <nestedChildShapes>
+    <exampleShape Id="c3c715b0-371c-4752-b3df-6004098a0b6e" absoluteBounds="0.5, 1.75, 2, 0.75">
+      <exampleElementMoniker name="/36a78650-374b-48c9-8ce2-317508a179cb/ExampleElement1" />
+    </exampleShape>
+    <exampleShape Id="f09f2dec-92d4-473f-85f8-081c6d1b29f2" absoluteBounds="3, 0.5, 2, 0.75">
+      <exampleElementMoniker name="/36a78650-374b-48c9-8ce2-317508a179cb/ExampleElement2" />
+    </exampleShape>
+    <exampleConnector Id="a0150e73-9256-4bd3-a6f7-4695bc3e7c0b" edgePoints="[(1.5 : 1.75); (1.5 : 0.875); (3 : 0.875)]" fixedFrom="Algorithm" fixedTo="Algorithm" TargetRelationshipDomainClassId="4db44668-a8b4-450d-957c-fbcfa7044780">
+      <nodes>
+        <exampleShapeMoniker Id="c3c715b0-371c-4752-b3df-6004098a0b6e" />
+        <exampleShapeMoniker Id="f09f2dec-92d4-473f-85f8-081c6d1b29f2" />
+      </nodes>
+    </exampleConnector>
+  </nestedChildShapes>
+</deliveryLanguageDiagram>

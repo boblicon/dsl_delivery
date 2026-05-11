@@ -1,0 +1,7 @@
+<#@ Dsl processor="DslDirectiveProcessor" requires="fileName='..\..\Dsl\DslDefinition.dsl'" #>
+<#
+	// CmdSet Guid must be defined before master template is included
+	// This Guid must be kept synchronized with the CommandSetId Guid in Constants.tt
+	Guid guidCmdSet = new Guid ("a9b0bc77-bdb8-4888-a830-c00dbde0cdc2");
+#>
+<#@ include file="DslPackage\GeneratedVSCT.tt" #>
